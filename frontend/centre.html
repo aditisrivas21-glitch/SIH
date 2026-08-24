@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Centre view — AgriQ</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="nav-root"></div>
+
+<div class="page">
+  <h1 class="page-title">Centre queue control</h1>
+  <p class="page-desc">Pick your procurement centre to see who's being served and move the queue forward.</p>
+
+  <div class="field" style="max-width:340px;">
+    <label for="centerSelect">Procurement centre</label>
+    <select id="centerSelect"></select>
+  </div>
+
+  <div id="queueRoot" style="margin-top:20px;"></div>
+
+  <div class="section-head" style="margin-top:48px;">
+    <span class="section-eyebrow">Add a centre</span>
+  </div>
+  <p class="page-desc" style="margin-bottom:16px;">For demo setup — registers a new procurement centre with a default daily capacity.</p>
+  <div class="alert error" id="centerAlert"></div>
+  <form id="addCenterForm" class="two-col" style="align-items:flex-end; gap:16px; max-width:760px;">
+    <div class="field" style="margin:0;"><label for="cName">Name</label><input id="cName" required placeholder="Kisan Seva Mandi" /></div>
+    <div class="field" style="margin:0;"><label for="cLocation">Location</label><input id="cLocation" required placeholder="Sector 12, Ghaziabad" /></div>
+    <div class="field" style="margin:0;"><label for="cCapacity">Daily capacity</label><input id="cCapacity" type="number" min="1" value="100" /></div>
+    <button class="btn btn-outline" type="submit" style="margin:0;">Add centre</button>
+  </form>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/centre.js"></script>
+</body>
+</html>

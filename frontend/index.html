@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AgriQ — Move your harvest, not your day</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="nav-root"></div>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow" id="greeting">GOOD MORNING, FARMER</span>
+      <h1>Move your harvest,<br /><span class="accent">not your day.</span></h1>
+      <p class="hero-sub">Book a verified mandi slot and know exactly when you'll be served.</p>
+      <div class="hero-cta">
+        <a href="book.html" class="btn btn-primary" id="ctaBook">Book a slot</a>
+        <a href="status.html" class="btn btn-outline" id="ctaStatus">Check my status</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <svg viewBox="0 0 560 460" xmlns="http://www.w3.org/2000/svg">
+        <rect width="560" height="460" rx="24" fill="#DCEEDD"/>
+        <circle cx="450" cy="90" r="52" fill="#F7E2CE"/>
+        <path d="M0 330 Q140 280 280 320 T560 300 V460 H0 Z" fill="#BEE0BE"/>
+        <path d="M0 360 Q140 320 280 350 T560 335 V460 H0 Z" fill="#9FD19F"/>
+        <g stroke="#7FBE83" stroke-width="3" stroke-linecap="round">
+          <path d="M60 420 V370" /><path d="M90 425 V365" /><path d="M120 420 V372" />
+          <path d="M150 428 V368" /><path d="M180 420 V374" /><path d="M210 425 V366" />
+          <path d="M240 420 V372" /><path d="M270 428 V368" /><path d="M300 420 V374" />
+          <path d="M330 425 V366" /><path d="M360 420 V372" /><path d="M390 428 V368" />
+          <path d="M420 420 V374" /><path d="M450 425 V366" /><path d="M480 420 V372" />
+        </g>
+        <g transform="translate(210,150)">
+          <ellipse cx="90" cy="240" rx="70" ry="14" fill="#9FD19F" opacity=".6"/>
+          <path d="M70 235 C55 180 60 120 85 80" stroke="#1B5E33" stroke-width="10" stroke-linecap="round" fill="none"/>
+          <circle cx="88" cy="70" r="22" fill="#F2C79A"/>
+          <path d="M64 60 Q88 30 112 60 Q108 44 88 42 Q68 44 64 60Z" fill="#1B5E33"/>
+          <path d="M70 82 C60 100 55 140 62 170" stroke="#F2C79A" stroke-width="9" stroke-linecap="round" fill="none"/>
+          <path d="M108 82 C124 100 130 130 122 152" stroke="#F2C79A" stroke-width="9" stroke-linecap="round" fill="none"/>
+          <path d="M55 95 h70 l-6 100 h-58 z" fill="#2F8F46"/>
+          <path d="M60 195 l-8 45 M116 195 l8 45" stroke="#1B5E33" stroke-width="10" stroke-linecap="round"/>
+          <g transform="translate(96,40) rotate(18)">
+            <path d="M0 0 C40 -6 70 -30 85 -62" stroke="#C6773A" stroke-width="7" stroke-linecap="round" fill="none"/>
+            <g stroke="#E7B65C" stroke-width="5" stroke-linecap="round">
+              <path d="M20 -10 l14 -18"/><path d="M34 -20 l16 -16"/><path d="M48 -32 l16 -14"/>
+              <path d="M60 -44 l16 -12"/><path d="M72 -55 l14 -10"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+      <div class="floating-card">
+        <span class="pulse-dot"></span>
+        <div>
+          <div class="fc-title" id="queueLine1">Queue is moving</div>
+          <div class="fc-val" id="queueLine2">On time</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats" id="statCards"></div>
+
+<section class="section">
+  <div class="two-col">
+    <div>
+      <div class="section-head"><span class="section-eyebrow">Quick action</span></div>
+      <div class="action-list">
+        <a href="book.html" class="action-item">
+          <span class="chip mint" id="qa1"></span>
+          <div><div class="ai-title">Book a mandi slot</div><div class="ai-sub">Pick a centre, date and reserve your token</div></div>
+          <span class="arrow" id="qa1arrow"></span>
+        </a>
+        <a href="status.html" class="action-item">
+          <span class="chip blue" id="qa2"></span>
+          <div><div class="ai-title">Track today's queue</div><div class="ai-sub">See your live token position and status</div></div>
+          <span class="arrow" id="qa2arrow"></span>
+        </a>
+        <a href="centre.html" class="action-item">
+          <span class="chip peach" id="qa3"></span>
+          <div><div class="ai-title">Centre operator view</div><div class="ai-sub">Running a mandi? Manage the queue here</div></div>
+          <span class="arrow" id="qa3arrow"></span>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-head"><span class="section-eyebrow">Why AgriQ</span></div>
+      <div class="why-list">
+        <div class="why-item">
+          <span class="why-num">01</span>
+          <div><h3>No more sunrise queues</h3><p>Reserve a token in advance and arrive closer to your actual turn.</p></div>
+        </div>
+        <div class="why-item">
+          <span class="why-num">02</span>
+          <div><h3>A live view of the line</h3><p>See which token the centre is serving right now, updated as it moves.</p></div>
+        </div>
+        <div class="why-item">
+          <span class="why-num">03</span>
+          <div><h3>One number, start to finish</h3><p>The same token follows you from booking through payment.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<p class="footer-note">AgriQ · verified mandi queueing for farmers</p>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
